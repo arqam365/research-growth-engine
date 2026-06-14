@@ -1,0 +1,229 @@
+@page {
+  size: A4;
+  margin: 22mm 18mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  color: #1f2430;
+  line-height: 1.65;
+  font-size: 10.5pt;
+}
+
+/* ---------- Cover page ---------- */
+
+.cover {
+  min-height: 235mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 48px 40px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 55%, #0f3460 100%);
+  color: #f5f6fa;
+  page-break-after: always;
+}
+
+.cover-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 10pt;
+  font-weight: 600;
+  color: #4ecca3;
+  margin-bottom: 18px;
+}
+
+.cover-title {
+  font-size: 38pt;
+  font-weight: 800;
+  line-height: 1.15;
+  margin: 0 0 18px 0;
+  color: #ffffff;
+}
+
+.cover-subtitle {
+  font-size: 14pt;
+  color: #c9d1d9;
+  max-width: 80%;
+  margin: 0;
+}
+
+.cover-meta {
+  border-top: 1px solid rgba(255, 255, 255, 0.18);
+  padding-top: 18px;
+  font-size: 10pt;
+  color: #c9d1d9;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cover-meta strong {
+  color: #ffffff;
+}
+
+/* ---------- Headings ---------- */
+
+h1 {
+  font-size: 22pt;
+  font-weight: 800;
+  color: #0f3460;
+  border-bottom: 3px solid #4ecca3;
+  padding-bottom: 8px;
+  margin-top: 0;
+}
+
+h2 {
+  font-size: 15pt;
+  font-weight: 700;
+  color: #16213e;
+  margin-top: 28px;
+  margin-bottom: 10px;
+  border-left: 4px solid #4ecca3;
+  padding-left: 10px;
+}
+
+h3 {
+  font-size: 12pt;
+  font-weight: 700;
+  color: #0f3460;
+  margin-top: 18px;
+  margin-bottom: 8px;
+}
+
+/* ---------- Page breaks ---------- */
+
+.page-break {
+  page-break-before: always;
+}
+
+/* ---------- Tables ---------- */
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 12px 0 18px 0;
+  font-size: 9.5pt;
+  page-break-inside: avoid;
+}
+
+tr {
+  page-break-inside: avoid;
+}
+
+th {
+  background: #0f3460;
+  color: #ffffff;
+  text-align: left;
+  padding: 8px 10px;
+  font-weight: 600;
+}
+
+td {
+  padding: 7px 10px;
+  border-bottom: 1px solid #e1e5ea;
+  vertical-align: top;
+}
+
+tr:nth-child(even) td {
+  background: #f6f8fb;
+}
+
+/* ---------- Code / pre ---------- */
+
+pre {
+  background: #16213e;
+  color: #e6e6e6;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 7.5pt;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-x: hidden;
+}
+
+code {
+  background: #eef1f5;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 9.5pt;
+}
+
+pre code {
+  background: none;
+  padding: 0;
+}
+
+/* ---------- Misc ---------- */
+
+blockquote {
+  border-left: 4px solid #4ecca3;
+  margin: 12px 0;
+  padding: 6px 14px;
+  background: #f6f8fb;
+  color: #444;
+}
+
+a {
+  color: #0f3460;
+}
+
+ul, ol {
+  padding-left: 22px;
+}
+
+.callout {
+  background: #eafaf3;
+  border: 1px solid #4ecca3;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin: 14px 0;
+}
+
+/* ---------- Flow diagram ---------- */
+
+.flow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 10px 0;
+  page-break-inside: avoid;
+}
+
+.flow-step {
+  flex: 1 1 0;
+  background: #0f3460;
+  color: #ffffff;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 8.5pt;
+  font-weight: 700;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.flow-step.flow-accent {
+  background: #16213e;
+  border: 1px solid #4ecca3;
+}
+
+.flow-sub {
+  display: block;
+  font-weight: 400;
+  font-size: 7.5pt;
+  color: #c9d1d9;
+  margin-top: 4px;
+}
+
+.flow-arrow {
+  color: #4ecca3;
+  font-weight: 700;
+  font-size: 12pt;
+  flex: 0 0 auto;
+}

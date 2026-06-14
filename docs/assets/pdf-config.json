@@ -1,0 +1,20 @@
+{
+  "stylesheet": ["docs/assets/pdf-theme.css"],
+  "document_title": "Research & Growth Engine",
+  "launch_options": {
+    "args": ["--no-sandbox", "--disable-setuid-sandbox"]
+  },
+  "pdf_options": {
+    "format": "A4",
+    "printBackground": true,
+    "displayHeaderFooter": true,
+    "headerTemplate": "<div></div>",
+    "footerTemplate": "<div style=\"font-size:8px;width:100%;text-align:center;color:#999;\">Page <span class=\"pageNumber\"></span> of <span class=\"totalPages\"></span></div>",
+    "margin": {
+      "top": "22mm",
+      "bottom": "18mm",
+      "left": "18mm",
+      "right": "18mm"
+    }
+  }
+}
